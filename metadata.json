@@ -1,0 +1,6 @@
+{
+  "name": "Student Information Form",
+  "description": "A clean, modern student information registration form with field validation and submission confirmation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
